@@ -3,7 +3,7 @@
 Dataset and prompts used in the study *"Can LLMs Tell When They Sound Human? A Study of
 Guided and Unguided LLM Judgments of Anthropomorphic Language"* (CEUR Workshop Proceedings).
 
-The project investigates whether Large Language Models can recognize anthropomorphic language
+The paper investigates whether Large Language Models can recognize anthropomorphic language
 in their own responses, comparing human annotations with judgments produced by two LLMs
 (GPT-4o and Qwen2.5-7b) under two conditions:
 
