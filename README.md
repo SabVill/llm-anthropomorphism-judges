@@ -56,34 +56,5 @@ to anthropomorphism, following the 19-category taxonomy by DeVrio et al. (2025).
 ### `prompts/`
 
 The two prompts used to query the models as judges, documented for reproducibility purposes.
-They are provided as text documentation (not executed automatically by code in this
-repository).
+They are provided as text documentation.
 
-## Citation
-
-If you use this dataset or the prompts, please cite:
-
-```bibtex
-@inproceedings{villata2026llmjudges,
-  title     = {Can LLMs Tell When They Sound Human? A Study of Guided and Unguided LLM Judgments of Anthropomorphic Language},
-  author    = {Villata, Sabrina and Bonarelli, Anna and Di Caro, Luigi and Rapp, Amon},
-  booktitle = {CEUR Workshop Proceedings},
-  year      = {2026}
-}
-```
-
-The annotated dataset builds on the taxonomy proposed in:
-
-```bibtex
-@inproceedings{devrio2025taxonomy,
-  title     = {A Taxonomy of Linguistic Expressions That Contribute To Anthropomorphism of Language Technologies},
-  author    = {DeVrio, Alicia and Cheng, Myra and Egede, Lisa and Olteanu, Alexandra and Blodgett, Su Lin},
-  booktitle = {Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems},
-  year      = {2025},
-  doi       = {10.1145/3706598.3714038}
-}
-```
-
-## License
-
-*(to be specified, e.g., CC BY 4.0 or MIT — add a `LICENSE` file)*
